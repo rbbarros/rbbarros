@@ -1,10 +1,19 @@
 # [Raquel Barros] <img src="https://i.gifer.com/KLzy.gif" width="70px">
 
-Eu sou <strong>Raquel Barros</strong>, <strong>Sou estudante de ADS pelo SENAC/2025,tenho formação em Agronomia, mas estou em transição de carreira para área tecnológica</strong> 👨🏻‍💻 
+# Olá, eu sou a Raquel Barros 👋
 
-- 🚀 Atualmente estou aprendendo: <strong>Análise e Desenvolvimento de Sistemas</strong> 
-- 💬 Pergunte-me sobre: <strong>Gosto de assistir filmes e séries, e esportes (volei, etc)</strong>
-- 📣 Nós podemos falar em: <strong>Por enquanto, português</strong>
+Sou estudante de Análise e Desenvolvimento de Sistemas pelo SENAC e profissional em transição de carreira para a área de tecnologia. Com formação prévia em Engenharia Agronômica, trago uma sólida bagagem analítica, raciocínio lógico e experiência com resolução de problemas complexos que agora aplico no desenvolvimento de software.
+
+### 🛠️ Tecnologias e Ferramentas
+* **Linguagens & Backend:** Python, SQL
+* **Frontend & Web:** JavaScript, HTML, CSS
+* **Modelagem & Design:** Figma, Draw.io, Mermaid
+
+### 🎯 Objetivos e Aprendizado
+* 🚀 **Atualmente focada em:** Desenvolvimento Backend (Python/SQL), Arquitetura de Sistemas e metodologias ágeis para projetos acadêmicos e integradores.
+* 💬 **Vamos conversar sobre:** Desenvolvimento de software, transição de carreira e colaboração em projetos open-source.
+* 💬 Aberta a conexões profissionais, mentorias e oportunidades de estágio/Júnior.
+---
 
 <div align="center">
 
